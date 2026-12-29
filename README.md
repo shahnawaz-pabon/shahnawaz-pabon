@@ -1,4 +1,9 @@
 <div align="center"> <img src="./images/profile-header-image.png"> </div>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/shahnawazhossan"><img src="https://img.shields.io/badge/Support_my_work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support my work"></a>
+  <a href="https://github.com/shahnawaz-pabon/own-chat"><img src="https://img.shields.io/badge/Try_Own_Chat-1abc9c?style=for-the-badge&logo=github&logoColor=white&labelColor=17202A" alt="Try Own Chat"></a>
+</p>
 <br>
 <br>
 <!-- <img align="right" width="400" height="250" alt="boy with computer" src="./images/coffee.png" /> -->
@@ -69,11 +74,25 @@ Previous Github Stats
 </a>
 -->
 
-## :sparkling_heart: Support me
+## :sparkling_heart: Support my work
 
-I already want to express my gratitude for using my projects. Buy me a coffee if you'd like to take it a step further and support my open source work:
+<div align="center">
 
-[![BuyMeACoffee](https://img.shields.io/badge/buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/shahnawazhossan)
+I build open source tools in my own time and share them for free.<br>
+If one of them helped you, a coffee helps me keep building and maintaining them.
+
+<a href="https://www.buymeacoffee.com/shahnawazhossan"><img height="40" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+
+**What you would be supporting**
+
+<a href="https://github.com/shahnawaz-pabon/own-chat"><img width="560" src="https://raw.githubusercontent.com/shahnawaz-pabon/own-chat/main/docs/images/chat-light.png" alt="Own Chat showing a formula, a table and highlighted code"></a>
+
+**[Own Chat](https://github.com/shahnawaz-pabon/own-chat)**: a private chat app for OpenRouter, Ollama, LM Studio and any OpenAI-compatible API.<br>
+No account, no tracking, and your chats stay in your browser. **[Try it now](https://shahnawaz-pabon.github.io/own-chat/)**
+
+Starring a project or sharing it with a friend helps too. Thank you! :green_heart:
+
+</div>
 
 <br>
 <br>
