@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./images/readme/banner-dark.svg">
-  <img src="./images/readme/banner-light.svg" width="100%" alt="MD. Shahnawaz Hossan, Software &amp; AI Engineer">
+  <source media="(prefers-color-scheme: dark)" srcset="./images/readme/hero-dark.svg">
+  <img src="./images/readme/hero-light.svg" width="100%" alt="ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ (Quran, Surah Al-Alaq 96:1). MD. Shahnawaz Hossan, Software &amp; AI Engineer">
 </picture>
 
 <p align="center">
