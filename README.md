@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://www.buymeacoffee.com/shahnawazhossan"><img src="https://img.shields.io/badge/Support_my_work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support my work"></a>
+  <a href="https://ko-fi.com/mdshahnawazhossan"><img src="https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a>
   <a href="https://github.com/shahnawaz-pabon/own-chat"><img src="https://img.shields.io/badge/Try_Own_Chat-1abc9c?style=for-the-badge&logo=github&logoColor=white&labelColor=17202A" alt="Try Own Chat"></a>
 </p>
 <br>
@@ -82,6 +83,7 @@ I build open source tools in my own time and share them for free.<br>
 If one of them helped you, a coffee helps me keep building and maintaining them.
 
 <a href="https://www.buymeacoffee.com/shahnawazhossan"><img height="40" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+<a href="https://ko-fi.com/mdshahnawazhossan"><img height="40" src="https://img.shields.io/badge/Support_me_on_Ko--fi-FF6433?style=for-the-badge&logo=kofi&logoColor=white" alt="Support me on Ko-fi"></a>
 
 **What you would be supporting**
 
